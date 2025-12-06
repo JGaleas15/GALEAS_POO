@@ -8,4 +8,4 @@ class Avion:  # defino la clase Avion
 
 # (uso polimorfismo: mismo metodo, distinto resultado
 for transporte in [Auto(), Avion()]:  # recorro lista con Auto y Avion
-    transporte.mover()  # ejecuto mover según el objeto
+    transporte.mover()  # ejecuto mover según el objeto   fin
